@@ -1149,6 +1149,20 @@
       }
     }
   </style>
+<style id="volle-breite">/* >>> Volle Breite am PC (Regel von Marcel): kein max-width um den Inhalt */
+@media (min-width:1200px){
+:root{--rand:clamp(26px,3vw,96px)}
+html,body{overflow-x:clip!important}
+.faq,.faq-list,.faq-items{max-width:none!important}
+.nav,.hero,.section-inner,.footer-inner{width:calc(100% - 2*var(--rand))!important;max-width:none!important}
+.nav .nav,.nav .hero,.nav .section-inner,.nav .footer-inner,.hero .nav,.hero .hero,.hero .section-inner,.hero .footer-inner,.section-inner .nav,.section-inner .hero,.section-inner .section-inner,.section-inner .footer-inner,.footer-inner .nav,.footer-inner .hero,.footer-inner .section-inner,.footer-inner .footer-inner{width:auto!important}
+}
+@media (min-width:1700px){.nav,.hero,.section-inner,.footer-inner{zoom:1.12}.nav .nav,.nav .hero,.nav .section-inner,.nav .footer-inner,.hero .nav,.hero .hero,.hero .section-inner,.hero .footer-inner,.section-inner .nav,.section-inner .hero,.section-inner .section-inner,.section-inner .footer-inner,.footer-inner .nav,.footer-inner .hero,.footer-inner .section-inner,.footer-inner .footer-inner{zoom:1}}
+@media (min-width:1880px){.nav,.hero,.section-inner,.footer-inner{zoom:1.2}.nav .nav,.nav .hero,.nav .section-inner,.nav .footer-inner,.hero .nav,.hero .hero,.hero .section-inner,.hero .footer-inner,.section-inner .nav,.section-inner .hero,.section-inner .section-inner,.section-inner .footer-inner,.footer-inner .nav,.footer-inner .hero,.footer-inner .section-inner,.footer-inner .footer-inner{zoom:1}}
+@media (min-width:2300px){.nav,.hero,.section-inner,.footer-inner{zoom:1.42}.nav .nav,.nav .hero,.nav .section-inner,.nav .footer-inner,.hero .nav,.hero .hero,.hero .section-inner,.hero .footer-inner,.section-inner .nav,.section-inner .hero,.section-inner .section-inner,.section-inner .footer-inner,.footer-inner .nav,.footer-inner .hero,.footer-inner .section-inner,.footer-inner .footer-inner{zoom:1}}
+@media (min-width:2540px){.nav,.hero,.section-inner,.footer-inner{zoom:1.56}.nav .nav,.nav .hero,.nav .section-inner,.nav .footer-inner,.hero .nav,.hero .hero,.hero .section-inner,.hero .footer-inner,.section-inner .nav,.section-inner .hero,.section-inner .section-inner,.section-inner .footer-inner,.footer-inner .nav,.footer-inner .hero,.footer-inner .section-inner,.footer-inner .footer-inner{zoom:1}}
+@media (min-width:3400px){.nav,.hero,.section-inner,.footer-inner{zoom:2.05}.nav .nav,.nav .hero,.nav .section-inner,.nav .footer-inner,.hero .nav,.hero .hero,.hero .section-inner,.hero .footer-inner,.section-inner .nav,.section-inner .hero,.section-inner .section-inner,.section-inner .footer-inner,.footer-inner .nav,.footer-inner .hero,.footer-inner .section-inner,.footer-inner .footer-inner{zoom:1}}
+/* <<< Volle Breite */</style>
 </head>
 
 <body>
